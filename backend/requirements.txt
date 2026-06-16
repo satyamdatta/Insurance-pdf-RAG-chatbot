@@ -2,9 +2,8 @@ fastapi
 uvicorn
 langchain
 langchain-community
-langchain-huggingface
 faiss-cpu
-sentence-transformers
-pypdf
 groq
-python-dotenv
+langchain-huggingface
+sentence-transformers==3.0.1
+requests
